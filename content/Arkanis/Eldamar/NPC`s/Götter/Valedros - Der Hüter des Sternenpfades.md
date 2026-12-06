@@ -1,8 +1,9 @@
 ---
-{"publish":true,"created":"2025-12-12T14:47:38.870+01:00","modified":"2025-12-28T19:20:01.800+01:00","cssclasses":""}
+publish: true
+created: 2025-12-12T13:47:38.870Z
+modified: 2025-12-28T18:20:01.800Z
+published: 2025-12-28T18:20:01.800Z
 ---
-
-
 
 ​**Ursprung und Genesis**
 

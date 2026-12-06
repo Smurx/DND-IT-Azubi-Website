@@ -1,8 +1,11 @@
 ---
-{"publish":true,"created":"2025-12-10T19:15:51.192+01:00","modified":"2025-12-28T19:19:53.574+01:00","cssclasses":""}
+publish: true
+created: 2025-12-10T18:15:51.192Z
+modified: 2025-12-28T18:19:53.574Z
+published: 2025-12-28T18:19:53.574Z
 ---
 
-**Die Gewässer rund um Eldamar**  
+**Die Gewässer rund um Eldamar**\
 Die Gewässer um Eldamar sind tatsächlich ziemlich flach. Die kleinen Inseln sind fast alle unbewohnt. Die Inseln im Süden und Westen sind fast ausschließlich natürliche Sandbänke und flache Inseln, die bestimmten Meereslebewesen und Piraten Unterschlupf bieten.
 
 Vor Jahrtausenden existierte eine Landbrücke, die den nordöstlichen Teil Eldamars mit den höher gelegenen Kontinenten verband. Der Meeresspiegel stieg jedoch an, und die Landbrücke zerfiel in kleine Inseln.

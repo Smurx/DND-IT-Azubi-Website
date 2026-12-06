@@ -1,5 +1,8 @@
 ---
-{"publish":true,"created":"2025-12-10T19:15:51.172+01:00","modified":"2025-12-28T19:19:39.003+01:00","cssclasses":""}
+publish: true
+created: 2025-12-10T18:15:51.172Z
+modified: 2025-12-28T18:19:39.003Z
+published: 2025-12-28T18:19:39.003Z
 ---
 
 Die Insel Eldamar ist etwa so groß wie England. Sie ist zwar leicht zu Fuß zu bereisen, aber es dauert lange, von einem Ende zum anderen zu gelangen. Zum Beispiel dauert die Reise von Callindale (im Norden) nach Syhonas (im Süden) 3-4 Wochen zu Fuß und 2 Wochen zu Pferd. Die Karte der Spieler enthält bewusst nicht alle Dörfer und Städte, da diese von den Spielern selbst entdeckt und eingetragen werden sollten. Milithdrir ist unterirdisch mit dem Fluss Straussand und Kofali verbunden. Die Verbindung ist nicht groß genug für große Schiffe, aber Menschen können sie für den Transport unter den Bergen nutzen.
